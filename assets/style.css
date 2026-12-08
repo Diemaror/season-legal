@@ -1,0 +1,31 @@
+/* season-legal · sin fuentes externas, sin scripts. Contraste AA en claro y oscuro. */
+:root{--bg:#fbfbfd;--ink:#1b1d22;--muted:#5a5f6b;--line:#dde0e6;--accent:#2a56b0;--mark:#fff1b8;--mark-ink:#5a4300;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#121318;--ink:#eceef3;--muted:#a3a9b6;--line:#2c303a;--accent:#9dbaf6;--mark:#4a3d00;--mark-ink:#ffe9a3}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--bg);padding:.5rem 1rem;z-index:1}
+.skip:focus{left:1rem;top:1rem}
+header.site,nav,main,footer.site{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+header.site{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1.5rem}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;padding:.75rem 0;margin:0;border-bottom:1px solid var(--line)}
+nav a[aria-current="page"]{font-weight:600;text-decoration:none;color:var(--ink)}
+main{padding-top:1.5rem;padding-bottom:3rem}
+h1{font-size:clamp(1.75rem,5vw,2.25rem);line-height:1.15;letter-spacing:-.02em;margin:.5rem 0 .75rem}
+h2{font-size:1.3rem;margin:2.25rem 0 .5rem;line-height:1.25}
+h3{font-size:1.05rem;margin:1.5rem 0 .25rem}
+p,ul,dl{margin:0 0 1rem}
+ul{padding-left:1.25rem}
+a{color:var(--accent);text-underline-offset:.15em}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:2px}
+.meta{color:var(--muted);font-size:.95rem}
+.resumen{font-size:1.125rem;border-left:4px solid var(--accent);padding:.25rem 0 .25rem 1rem}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1rem}
+dt{font-weight:600}dd{margin:0}
+mark.pendiente{background:var(--mark);color:var(--mark-ink);padding:0 .2em;border-radius:3px;font-weight:600}
+.idiomas{display:grid;gap:1rem 2rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.idiomas h2{margin-top:1rem}
+footer.site{color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:1rem;padding-bottom:2rem}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{nav,.skip,header.site .lang{display:none}a{color:inherit}}
